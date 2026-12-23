@@ -252,3 +252,7 @@ Notas:
 - Vite
 - Axios
 - Tailwind CSS
+
+## Créditos
+
+Desarrollado en equipo por Manuel Pereira Duarte y Bautista Roffe Apra. Lo trabajamos juntos en local y se publicó desde la cuenta de Bautista: https://github.com/bautistaroffe/Simulacion
